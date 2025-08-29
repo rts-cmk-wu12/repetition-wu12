@@ -1,0 +1,19 @@
+@use "../../../variables";
+
+.siteHeader {
+	padding: 1rem 2rem;
+	display: flex;
+	justify-content: space-between;
+}
+
+.lightTheme {
+	.siteHeader {
+		background: variables.$light-gradient-color;
+	}
+}
+
+.darkTheme {
+	.siteHeader {
+		background: variables.$dark-gradient-color;
+	}
+}

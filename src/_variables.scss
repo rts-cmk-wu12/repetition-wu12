@@ -1,0 +1,13 @@
+$light-foreground-color: #111111;
+$light-background-color: #f5f5f5;
+$light-brand-color: #f393f3;
+$light-gradient-color: linear-gradient(to bottom, $light-brand-color, darken($light-brand-color, 5%));
+$light-button-background-color: #d6d6d6;
+$light-button-background-color-hover: #bebebe;
+$light-input-border-color: #a3a3a3;
+$light-input-border-color-hover: #838383;
+
+$dark-foreground-color: $light-background-color;
+$dark-background-color: darken($light-brand-color, 60%);
+$dark-brand-color: #943594;
+$dark-gradient-color: linear-gradient(to bottom, $dark-brand-color, darken($dark-brand-color, 5%));

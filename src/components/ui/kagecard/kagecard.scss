@@ -1,0 +1,23 @@
+@use "../../../variables";
+
+.lightTheme {
+	.kageCard {
+		background-color: variables.$light-background-color;
+
+		&__heading,
+		&__text {
+			color: variables.$light-foreground-color;
+		}
+	}
+}
+
+.darkTheme {
+	.kageCard {
+		background-color: variables.$dark-background-color;
+
+		&__heading,
+		&__text {
+			color: variables.$dark-foreground-color;
+		}
+	}
+}

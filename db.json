@@ -1,0 +1,32 @@
+{
+  "kagepersoner": [
+    {
+      "name": "Jørgen",
+      "dough": "Lagkage",
+      "topping": "Tivoli",
+      "slug": "marmorkage-jørgen",
+      "price": 156,
+      "id": "df0b"
+    },
+    {
+      "id": "14a4",
+      "name": "Fødselsdagskage",
+      "slug": "muffin-med-jordbær-fødselsdagskage",
+      "dough": "Muffin med jordbær",
+      "topping": "Jordbærcreme",
+      "price": 14
+    }
+  ],
+  "users": [
+    {
+      "id": "1",
+      "username": "henning",
+      "password": "ost"
+    },
+    {
+      "id": "2",
+      "username": "lone",
+      "password": "yo"
+    }
+  ]
+}
